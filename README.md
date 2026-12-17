@@ -1,4 +1,4 @@
-# Hidden\_fetching
+# Hidden\_fetching 
 
 **JavaScript Bookmarklet: Script URL Extractor**
 
